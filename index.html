@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>K-Means Customer Clustering</title>
+
+  <!-- CHART JS -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <!-- BACKGROUND -->
+
+  <div class="bg one"></div>
+  <div class="bg two"></div>
+
+  <!-- DASHBOARD -->
+
+  <div class="dashboard">
+
+    <!-- HEADER -->
+
+    <div class="header">
+
+      <h1>
+        <i class="fa-solid fa-chart-pie"></i>
+        K-Means Customer Clustering
+      </h1>
+
+      <p>
+        Mall Customer Segmentation
+        Using Machine Learning
+      </p>
+
+    </div>
+
+    <!-- STATS -->
+
+    <div class="stats">
+
+      <div class="card">
+
+        <h2>Total Customers</h2>
+
+        <span>200</span>
+
+      </div>
+
+      <div class="card">
+
+        <h2>Clusters</h2>
+
+        <span>5</span>
+
+      </div>
+
+      <div class="card">
+
+        <h2>High Income</h2>
+
+        <span>42</span>
+
+      </div>
+
+      <div class="card">
+
+        <h2>Frequent Buyers</h2>
+
+        <span>68</span>
+
+      </div>
+
+    </div>
+
+    <!-- CHARTS -->
+
+    <div class="charts">
+
+      <!-- SCATTER CHART -->
+
+      <div class="chart-box">
+
+        <h2>Customer Segments</h2>
+
+        <canvas id="clusterChart"></canvas>
+
+      </div>
+
+      <!-- SPENDING ANALYSIS -->
+
+      <div class="chart-box">
+
+        <h2>Spending Score Analysis</h2>
+
+        <canvas id="spendingChart"></canvas>
+
+      </div>
+
+      <!-- INCOME ANALYSIS -->
+
+      <div class="chart-box">
+
+        <h2>Income Distribution</h2>
+
+        <canvas id="incomeChart"></canvas>
+
+      </div>
+
+      <!-- CLUSTER SIZE -->
+
+      <div class="chart-box">
+
+        <h2>Cluster Distribution</h2>
+
+        <canvas id="distributionChart"></canvas>
+
+      </div>
+
+    </div>
+
+    <!-- INSIGHTS -->
+
+    <div class="insights">
+
+      <h2>Customer Insights</h2>
+
+      <ul>
+
+        <li>
+          Cluster 1 contains high income
+          high spending customers.
+        </li>
+
+        <li>
+          Cluster 2 represents budget buyers.
+        </li>
+
+        <li>
+          Cluster 3 customers visit
+          frequently but spend less.
+        </li>
+
+        <li>
+          Premium customers contribute
+          maximum revenue.
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
